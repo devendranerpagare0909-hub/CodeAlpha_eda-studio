@@ -676,7 +676,7 @@ with tabs[5]:
                                  index=L["num_all"].index(target) if target in L["num_all"] else 0, key="h_num")
             grp = c[1].selectbox("Grouping variable", [g for g in L["group"] if g != num], key="h_grp")
             levels = df[grp].value_counts().index.tolist()
-            sel = c[2].multiselect("Groups to compare", levels, default=levels[:min(6, len(levels))], key="h_lv")
+            sel = c[2].multiselect("Groups to compare", levels, default=levels[:min(6, len(levels))], key=f"h_lv_{grp}")
             st.markdown(f"**H₀:** the distribution / mean of `{num}` is the same for all selected `{grp}` groups.  \n"
                         f"**H₁:** at least one group differs.")
             if len(sel) < 2:
