@@ -1,0 +1,9 @@
+streamlit>=1.40
+pandas>=2.0
+numpy
+scipy>=1.11
+plotly>=5.18
+statsmodels
+matplotlib
+tabulate
+openpyxl
